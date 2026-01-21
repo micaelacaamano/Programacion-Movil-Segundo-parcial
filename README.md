@@ -7,7 +7,7 @@ La aplicación permite gestionar reservas de habitaciones de hotel, realizando c
 
 ---
 
-## 🎯 Objetivo del Proyecto
+## Objetivo del Proyecto
 
 Desarrollar una aplicación Android que permita:
 
@@ -28,7 +28,7 @@ Desarrollar una aplicación Android que permita:
 
 ---
 
-## 📋 Funcionalidades Implementadas
+## Funcionalidades Implementadas
 
 ### 🏨 Gestión de Reservas
 - Registro de reservas con los siguientes datos:
@@ -72,7 +72,7 @@ Desarrollar una aplicación Android que permita:
 
 ---
 
-## ⭐ Funcionalidades Extra
+## Funcionalidades Extra
 
 - Toast informativo en cada acción:
   - Registrar
@@ -83,18 +83,6 @@ Desarrollar una aplicación Android que permita:
 - Botón de regreso al MainActivity
 
 ---
-
-## 📊 Criterios de Evaluación Cubiertos
-
-- Cálculo correcto del total a pagar  
-- Registro y búsqueda de reservas  
-- Validaciones de campos  
-- Limpieza de formulario  
-- Segundo Activity con comprobante  
-- Uso correcto de Layouts, RadioButtons e ImageButtons  
-
----
-
 ## 📊 Criterios de evaluación
 
 Puntaje total: **100 puntos**
@@ -110,9 +98,9 @@ Puntaje total: **100 puntos**
 
 ---
 
-## 👩‍💻 Desarrollado por
+## Desarrollado por
 
-**Mica**  
+**Micaela**  
 Tecnicatura en Desarrollo de Software  
 Materia: Programación Móvil
 
